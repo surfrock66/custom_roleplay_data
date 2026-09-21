@@ -1,11 +1,11 @@
 {
   "pack": {
-    "pack_format": 107.1,
+    "pack_format": 121.0,
     "min_format": 7,
-    "max_format": [107, 1],
+    "max_format": [121, 0],
     "supported_formats": {
       "min_inclusive": 7,
-      "max_inclusive": 107.1
+      "max_inclusive": 121.0
     },
     "description": [
       {
@@ -81,9 +81,18 @@
       {
         "directory": "v71-107.1",
         "min_format": 71,
-        "max_format": 9999999,
+        "max_format": [107, 1],
         "formats": {
           "min_inclusive": 71,
+          "max_inclusive": 107.1
+        }
+      },
+      {
+        "directory": "v121.0",
+        "min_format": [121, 0],
+        "max_format": 9999999,
+        "formats": {
+          "min_inclusive": 121.0,
           "max_inclusive": 9999999
         }
       }

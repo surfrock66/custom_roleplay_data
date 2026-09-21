@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:set_custom_model_data",
+  "floats": {
+    "values": [
+      {
+        "type": "minecraft:storage",
+        "storage": "custom_roleplay_data:number",
+        "path": "item_float_val"
+      }
+    ],
+    "mode": "replace_all"
+  }
+}

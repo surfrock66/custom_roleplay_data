@@ -1,0 +1,28 @@
+{
+    "pack": {
+        "pack_format": 97.1,
+        "min_format": 18,
+        "max_format": [97, 1],
+        "supported_formats": {
+            "min_inclusive": 18,
+            "max_inclusive": 97.1
+        },
+        "description": "Custom Roleplay Data Test Resource Pack by surfrock66"
+    },
+	"overlays": {
+		"entries": [
+			{
+                "min_format": 18,
+                "max_format": 42,
+				"formats": {"min_inclusive": 18, "max_inclusive": 42},
+				"directory": "overlay_crdt_042-018"
+			},
+			{
+                "min_format": 46,
+                "max_format": [97, 1],
+				"formats": {"min_inclusive": 46, "max_inclusive": 97.1},
+				"directory": "overlay_crdt_046-097.1"
+			}
+		]
+	}
+}
